@@ -1,10 +1,61 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
-  <title>405Zone-Legacy</title>
+  <title>405Zone-Legacy | Porky's Legacy – Indie Horror Wiki, Mod, News &amp; Music</title>
+  <meta name="description" content="Official website of ElProHD405, an indie developer who made: Porky's Legacy OG / Era of Corruption, Rewinded Saga & Era of Undone. Here you can find more info of my projects, wiki, and even easter eggs! :3">
+  <meta name="keywords" content="405Zone-Legacy, 405Zone, Porky, Porky's Legacy, Legacy, era of corruption, wiki, mod, horror, indie, indie horror, ElProHD405">
+  <meta name="author" content="elprohd405">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" id="seo-canonical" href="https://405zone-legacy.github.io/">
+
+  <!-- Open Graph (Discord, Facebook, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="405Zone-Legacy">
+  <meta property="og:title" content="405Zone-Legacy | Porky's Legacy">
+  <meta property="og:description" content="Indie horror projects by ElProHD405. Wiki, mod, projects, news, music and the Era of Corruption.">
+  <meta property="og:url" id="seo-og-url" content="https://405zone-legacy.github.io/">
+  <meta property="og:image" content="https://405zone-legacy.github.io/media/logo.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="405Zone-Legacy | Porky's Legacy">
+  <meta name="twitter:description" content="Indie horror projects by ElProHD405. Wiki, mod, projects, news, music and the Era of Corruption.">
+  <meta name="twitter:image" content="https://405zone-legacy.github.io/media/logo.png">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://405zone-legacy.github.io/#website",
+        "url": "https://405zone-legacy.github.io/",
+        "name": "405Zone-Legacy",
+        "alternateName": ["405Zone Legacy", "Porky's Legacy", "405Zone", "Porky's Legacy Wiki"],
+        "description": "Official website of ElProHD405, an indie developer who made: Porky's Legacy OG / Era of Corruption, Rewinded Saga & Era of Undone. Here you can find more info of my projects, wiki, and even easter eggs! :3",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://405zone-legacy.github.io/#creator" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://405zone-legacy.github.io/#creator",
+        "name": "elprohd405",
+        "url": "https://405zone-legacy.github.io/"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Visually hidden but readable by crawlers and screen readers */
+    .seo-sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
   <link rel="stylesheet" href="./css/index.css">
 </head>
 <body>
@@ -70,6 +121,36 @@
   <span id="spa-back-arrow">&#8592;</span>
   <span id="spa-back-label-wrap"><span id="spa-back-label">Back</span></span>
 </div>
+
+<script>
+/* SEO for the ?p= router: per-page canonical, og:url and title */
+(function () {
+  try {
+    var p = new URLSearchParams(location.search).get('p');
+    if (!p) return;
+    var url = 'https://405zone-legacy.github.io/?p=' + encodeURIComponent(p).replace(/%2F/g, '%2F');
+    var last = p.split('/').pop().replace(/[-_]/g, ' ');
+    last = last.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    document.getElementById('seo-canonical').setAttribute('href', url);
+    document.getElementById('seo-og-url').setAttribute('content', url);
+    document.title = last + " | 405Zone-Legacy – Porky's Legacy";
+  } catch (e) {}
+})();
+</script>
+<!-- Crawlable content: real text and real links (the hub buttons above are JS-driven) -->
+<main class="seo-sr">
+  <h1>405Zone-Legacy – Porky's Legacy</h1>
+  <p>405Zone-Legacy is the official website of Porky's Legacy, an indie horror project created by elprohd405. Explore the wiki, the mod, the Era of Corruption, project updates, news and original music.</p>
+  <nav aria-label="Main sections">
+    <ul>
+      <li><a href="./?p=about">About ElProHD405</a></li>
+      <li><a href="./?p=projects">Projects: Porky's Legacy OG/Era of Corruption; Rewinded Nights/Misery; Era of Undone;</a></li>
+      <li><a href="./?p=news">News and updates</a></li>
+      <li><a href="./?p=music">Music and soundtrack</a></li>
+      <li><a href="./?p=wiki">Porky's Legacy OG/EOC Wiki</a></li>
+    </ul>
+  </nav>
+</main>
 
 <script src="./js/music-player.js"></script>
 <script src="./js/splashes.js"></script>
