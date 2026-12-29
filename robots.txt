@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://405zone-legacy.github.io/sitemap.xml
