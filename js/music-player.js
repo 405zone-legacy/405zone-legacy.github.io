@@ -36,7 +36,9 @@
         'an_ending_it_is_so_let_me_speak':                  'An ending it is, so let me speak!',
         'flying_backwards':                                 'Flying Backwards',
         'corrupted_roots':                                  'Corrupted Roots',
-        'placeholder':                                      '[PLACEHOLDER]'
+        'placeholder':                                      '[PLACEHOLDER]',
+        'redacted':                                         '[REDACTED]',
+        'L34K3D_D3M1S3':                                    'L34K3D_D3M1S3'
     };
 
     var FALLBACK = 'familiar_smile';
@@ -57,7 +59,8 @@
         '13/06': { tracks: ['an_ending_it_is_so_let_me_speak'] },
         '12/07': { tracks: ['flying_backwards'] },
         '26/08': { tracks: ['corrupted_roots'] },
-        '01/10': { tracks: ['placeholder'] }
+        '01/10': { tracks: ['placeholder'] },
+        '29/12': { tracks: ['redacted'] }
     };
 
     var MAP = [
@@ -78,6 +81,7 @@
         { re: /corruption-research\/sinner.land/,                           tracks: ['that_place_youve_called_paradise'] },
         { re: /corruption-research\/broken.heaven/,                         tracks: ['broken_heaven'] },
         { re: /corruption-research\/error.3008/,                            tracks: ['void_ambiance'] },
+        { re: /projects\/era-of-undone/,                                    tracks: ['L34K3D_D3M1S3'] },
         { re: /^projects/,                                                  tracks: ['your_free_extra'] }
     ];
 
